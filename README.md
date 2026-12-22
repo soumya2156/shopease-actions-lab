@@ -1,1 +1,1 @@
-# shopease-actions-starter
+# shopease-actions-starter.
